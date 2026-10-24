@@ -22,14 +22,7 @@
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/-MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 
-### 📌 Featured Project
 
-**[TPL Vision — Predictive Equity Analyzer](https://github.com/Amaya237/tpl-vision)**
-A full-stack stock analysis web app for the Colombo Stock Exchange, built with Next.js, React, and TypeScript. Fetches live market data, computes technical indicators (moving averages, entry/exit levels), and includes an interactive profit calculator with a custom dark-themed UI.
-
-`Next.js` `React` `TypeScript` `Yahoo Finance API` `CSS Modules`
-
----
 
 ### 📊 GitHub Stats
 
